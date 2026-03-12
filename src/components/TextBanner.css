@@ -1,0 +1,68 @@
+.text-banner {
+  background: #0a0a08;
+  padding: 100px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-banner-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.banner-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 3.5vw, 3rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.5;
+  letter-spacing: 2px;
+}
+
+.accent-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 16px;
+  border-radius: 50px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-family: 'Inter', sans-serif;
+  vertical-align: middle;
+  margin: 0 4px;
+  animation: badgePulse 3s ease-in-out infinite;
+}
+
+.accent-badge.green {
+  background: #3D5A1E;
+  color: #C5D88A;
+}
+
+.accent-badge.dark {
+  background: #2a2a28;
+  color: #8B9A46;
+}
+
+.accent-badge.olive {
+  background: #5A6E2E;
+  color: #E8F0CC;
+}
+
+.accent-badge.lime {
+  background: #4A6D24;
+  color: #D4E4A5;
+}
+
+@keyframes badgePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+@media (max-width: 768px) {
+  .text-banner {
+    padding: 60px 20px;
+  }
+}

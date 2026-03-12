@@ -1,0 +1,148 @@
+.crafted {
+  background: #0a0a08;
+  padding: 120px 40px;
+}
+
+.crafted-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.section-tag {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: #8B9A46;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.crafted-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.crafted-accent {
+  color: #8B9A46;
+}
+
+.crafted-desc {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  max-width: 480px;
+}
+
+.crafted-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.crafted-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 16px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.crafted-step:hover {
+  background: rgba(139, 154, 70, 0.08);
+}
+
+.step-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #8B9A46;
+  min-width: 40px;
+}
+
+.step-title {
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.crafted-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.crafted-btn:hover {
+  background: #3D5A1E;
+  border-color: #3D5A1E;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(61, 90, 30, 0.3);
+}
+
+.crafted-right {
+  position: relative;
+}
+
+.crafted-image {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.4);
+}
+
+.crafted-image img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.crafted-image:hover img {
+  transform: scale(1.05);
+}
+
+.crafted-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(10, 10, 8, 0.6) 100%);
+}
+
+@media (max-width: 1024px) {
+  .crafted-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .crafted {
+    padding: 80px 20px;
+  }
+}
